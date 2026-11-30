@@ -1,0 +1,13 @@
+{
+  "product": "OptiMooc website",
+  "mode": "published-questionnaire-snapshot",
+  "sourceRevision": "6fc3d27a0c2ee991c5c7ac992957dd938cd934e4",
+  "questionnaireVersion": "0c6a039174e0cf66f74eb706ed8b116c",
+  "questionnaireProject": "options",
+  "questionnaireExportedAt": "2026-11-30T09:46:28.836Z",
+  "builtAt": "2026-11-30T09:52:58.628Z",
+  "backendSync": false,
+  "answers": "browser-only",
+  "alpaca": false,
+  "paidAI": false
+}
