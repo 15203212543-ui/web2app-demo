@@ -1,14 +1,14 @@
 {
   "product": "OptiMooc website",
   "mode": "app-entry-questionnaire-snapshot",
-  "sourceRevision": "1025bf7980b2e66f8038642ae69f01a9810119e9",
+  "sourceRevision": "13c9e914ee423f03d180cbce6b382fa12baf56ab",
   "questionnaireVersion": "options-learning-v2:1",
   "questionnaireSource": "finelo-hybrid/src/domain/options-learning-questionnaire-seed.json",
   "questionnairePaths": {
     "experienced": 10,
     "beginner": 11
   },
-  "builtAt": "2026-11-30T10:58:06.954Z",
+  "builtAt": "2026-12-01T02:08:52.539Z",
   "backendSync": false,
   "answers": "browser-only",
   "alpaca": false,
