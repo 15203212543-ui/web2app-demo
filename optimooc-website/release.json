@@ -1,9 +1,9 @@
 {
   "product": "OptiMooc website",
   "mode": "app-assessment-link",
-  "sourceRevision": "ee9b9ac96e009ae678dd8da853bf0cabead8e396",
+  "sourceRevision": "015ef3679fcefa13671e3e337dd9b5bdc9108336",
   "assessmentUrl": "https://optimooc.pages.dev/onboarding",
-  "builtAt": "2026-12-01T02:23:29.668Z",
+  "builtAt": "2026-12-03T05:22:35.921Z",
   "backendSync": false,
   "alpaca": false,
   "paidAI": false
