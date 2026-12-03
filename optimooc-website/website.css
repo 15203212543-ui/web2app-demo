@@ -8,3 +8,64 @@
 @media(max-width:343px){html,body{min-width:0}}
 /* Match the current App's selected OptiMooc D-link identity. */
 .brand-wordmark{display:block;width:155px;height:auto;max-width:100%;object-fit:contain}.mini-brand{background:none;box-shadow:none;border-radius:0;object-fit:contain}.footer .brand-wordmark{width:135px}@media(max-width:760px){.nav .brand-wordmark{width:132px}.nav{gap:12px}}@media(max-width:360px){.nav .brand-wordmark{width:118px}}
+
+/* Shared navigation and the corresponding translated page. */
+.language-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  min-height: 44px;
+  padding: 0 10px;
+  border: 1px solid #dcdde8;
+  border-radius: 11px;
+  background: white;
+  font-size: 13px;
+  font-weight: 600;
+}
+.language-toggle:hover, .feature-index a:hover { color: var(--primary); border-color: var(--primary); }
+.tool-card { display: flex; flex-direction: column; min-width: 0; }
+.tool-card > span:last-child { margin-top: auto; color: #595571; font-size: 12px; }
+.tool-card p, .faq-list details p { font-size: 14px; }
+.tool-card h3, .faq-list summary { font-size: 16px; }
+.tool-card i { color: var(--primary); }
+.feature-intro { padding-block: 36px 44px; }
+.feature-intro .text-link { margin-bottom: 36px; color: #55536e; }
+.feature-intro h1 { margin: 0; font-size: clamp(34px, 5vw, 58px); letter-spacing: -.04em; }
+.feature-intro > p:not(.eyebrow), .feature-body p { color: var(--muted); font-size: 16px; line-height: 1.8; max-width: 66ch; }
+.feature-intro .eyebrow { margin-bottom: 12px; color: #5951b8; }
+.feature-index { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.feature-index a { border: 1px solid #dad8e9; border-radius: 12px; padding: 11px 15px; background: white; font-size: 14px; }
+.feature-section { border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr 2fr; gap: 36px; padding-block: 42px; }
+.feature-section h2 { font-size: clamp(24px, 3vw, 32px); }
+.feature-body h3 { margin: 0; font-size: 20px; line-height: 1.45; }
+.feature-body p { margin: 8px 0 0; }
+.feature-body p + h3 { margin-top: 26px; }
+.feature-tools { display: grid; gap: 14px; }
+.feature-tool { display: flex; align-items: flex-start; gap: 18px; border: 1px solid var(--line); background: white; border-radius: 18px; padding: 24px; }
+.feature-tool .tool-icon { flex: none; }
+.feature-tool:target { border-color: #a8a2f2; }
+.feature-sections { margin-bottom: 20px; }
+@media (max-width: 760px) {
+  .nav { column-gap: 8px; }
+  .nav-cta { white-space: nowrap; }
+  .menu-toggle { order: 0; min-width: 44px; justify-content: center; }
+  .nav .brand-wordmark { width: clamp(95px, 25vw, 132px); }
+  .language-toggle { min-width: 44px; padding-inline: 7px; font-size: 12px; }
+  .feature-intro { padding-block: 24px 32px; }
+  .feature-section { grid-template-columns: 1fr; gap: 20px; padding-block: 28px; }
+  .feature-tool { gap: 12px; padding: 18px 14px; }
+  .feature-tool .tool-icon { width: 32px; height: 32px; font-size: 23px; }
+  .feature-body p { font-size: 15px; }
+}
+@media (max-width: 380px) {
+  .nav { column-gap: 5px; }
+  .nav-cta { padding-inline: 8px; gap: 4px; }
+}
+
+.nav-cta .compact-label { display: none; }
+@media (max-width: 380px) {
+  .nav-cta .full-label { display: none; }
+  .nav-cta .compact-label { display: inline; }
+  .nav-cta > span[aria-hidden] { display: none; }
+}
