@@ -1,3 +1,6 @@
+if (location.pathname.endsWith('/index.html')) {
+  history.replaceState(history.state, '', './' + location.search + location.hash);
+}
 const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('#main-nav');
 const setMenu=open=>{toggle?.setAttribute('aria-expanded',String(open));nav?.classList.toggle('is-open',open);};
 toggle?.addEventListener('click',()=>setMenu(toggle.getAttribute('aria-expanded')!=='true'));

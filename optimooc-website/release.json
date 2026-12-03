@@ -1,9 +1,10 @@
 {
   "product": "OptiMooc website",
   "mode": "app-assessment-link",
-  "sourceRevision": "015ef3679fcefa13671e3e337dd9b5bdc9108336",
+  "websiteUrl": "https://15203212543-ui.github.io/web2app-demo/optimooc-website/",
+  "sourceRevision": "1c6b668cfc04a8328b47c59ab18f5bd78eac1d60",
   "assessmentUrl": "https://optimooc.pages.dev/onboarding",
-  "builtAt": "2026-12-03T05:22:35.921Z",
+  "builtAt": "2026-12-03T05:39:17.024Z",
   "backendSync": false,
   "alpaca": false,
   "paidAI": false
